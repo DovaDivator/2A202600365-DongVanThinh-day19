@@ -1,0 +1,14 @@
+services:
+  neo4j:
+    image: neo4j:latest
+    container_name: neo4j_server
+    ports:
+      - "7474:7474" # Cổng cho giao diện Web (HTTP)
+      - "7687:7687" # Cổng cho kết nối Bolt (Dữ liệu)
+    volumes:
+      - ./data:/data
+      - ./logs:/logs
+      - ./import:/import
+      - ./plugins:/plugins
+    environment:
+      - NEO4J_AUTH=neo4j/123456a@ # Thay đổi mật khẩu tại đây

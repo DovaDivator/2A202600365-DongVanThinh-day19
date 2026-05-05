@@ -1,0 +1,17 @@
+# Core LLM & Framework
+langchain
+langchain-openai
+openai
+python-dotenv
+
+# Data & Graph Processing
+pandas
+networkx
+matplotlib
+neo4j
+chromadb
+wikipedia-api
+
+# Utilities
+pydantic
+tiktoken

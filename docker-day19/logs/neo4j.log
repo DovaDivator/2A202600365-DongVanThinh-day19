@@ -1,0 +1,32 @@
+2026-05-05 03:38:23.691+0000 INFO  Logging config in use: File '/var/lib/neo4j/conf/user-logs.xml'
+2026-05-05 03:38:23.724+0000 INFO  Starting...
+2026-05-05 03:38:26.325+0000 INFO  This instance is ServerId{29972fd5} (29972fd5-de2e-4ba0-9e54-51471e978ccf)
+2026-05-05 03:38:28.330+0000 INFO  ======== Neo4j 2026.04.0 ========
+2026-05-05 03:38:29.283+0000 INFO  X-Forward header processing enabled with security controls
+2026-05-05 03:38:29.284+0000 WARN  SECURITY WARNING: X-Forward headers accepted from any source - configure allow_proxies
+2026-05-05 03:38:29.285+0000 WARN  SECURITY WARNING: X-Forward headers accept any hostname - configure allow_hosts
+2026-05-05 03:38:50.838+0000 INFO  Anonymous Usage Data is being sent to Neo4j, see https://neo4j.com/docs/usage-data/
+2026-05-05 03:38:51.838+0000 INFO  This server has built-in support for online monitoring through Fleet Manager. Visit https://console.neo4j.io to get started!
+2026-05-05 03:39:09.262+0000 INFO  Bolt enabled on 0.0.0.0:7687.
+2026-05-05 03:39:13.905+0000 INFO  HTTP enabled on 0.0.0.0:7474.
+2026-05-05 03:39:13.909+0000 INFO  Remote interface available at http://localhost:7474/
+2026-05-05 03:39:13.921+0000 INFO  id: 8C7B43FA40D8008FFDBF34AFD1D46D3392C2359EA755EBCE14500A156876807C
+2026-05-05 03:39:13.923+0000 INFO  name: system
+2026-05-05 03:39:13.924+0000 INFO  creationDate: 2026-05-05T03:38:32.317Z
+2026-05-05 03:39:13.925+0000 INFO  Started.
+2026-05-05 11:08:46.685+0000 INFO  Logging config in use: File '/var/lib/neo4j/conf/user-logs.xml'
+2026-05-05 11:08:46.711+0000 INFO  Starting...
+2026-05-05 11:08:47.744+0000 INFO  This instance is ServerId{29972fd5} (29972fd5-de2e-4ba0-9e54-51471e978ccf)
+2026-05-05 11:08:50.408+0000 INFO  ======== Neo4j 2026.04.0 ========
+2026-05-05 11:08:51.126+0000 INFO  X-Forward header processing enabled with security controls
+2026-05-05 11:08:51.127+0000 WARN  SECURITY WARNING: X-Forward headers accepted from any source - configure allow_proxies
+2026-05-05 11:08:51.127+0000 WARN  SECURITY WARNING: X-Forward headers accept any hostname - configure allow_hosts
+2026-05-05 11:08:54.746+0000 INFO  Anonymous Usage Data is being sent to Neo4j, see https://neo4j.com/docs/usage-data/
+2026-05-05 11:08:55.749+0000 INFO  This server has built-in support for online monitoring through Fleet Manager. Visit https://console.neo4j.io to get started!
+2026-05-05 11:08:55.844+0000 INFO  Bolt enabled on 0.0.0.0:7687.
+2026-05-05 11:08:59.611+0000 INFO  HTTP enabled on 0.0.0.0:7474.
+2026-05-05 11:08:59.614+0000 INFO  Remote interface available at http://localhost:7474/
+2026-05-05 11:08:59.621+0000 INFO  id: 8C7B43FA40D8008FFDBF34AFD1D46D3392C2359EA755EBCE14500A156876807C
+2026-05-05 11:08:59.622+0000 INFO  name: system
+2026-05-05 11:08:59.623+0000 INFO  creationDate: 2026-05-05T03:38:32.317Z
+2026-05-05 11:08:59.624+0000 INFO  Started.
